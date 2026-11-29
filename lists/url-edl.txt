@@ -2124,7 +2124,9 @@
 101-efsane.shop
 101-eozel.xyz
 101-extra-alisveris-indirim-mobil-online-tr.alisveris.me
+101-extra-alisveris-mobil-cep-tr.giris-mobilde.online
 101-extra-alisveris-mobilde-bugune-ozel-sepet.sponsorum.site
+101-extra-bugun-icin-gecerli-alisveris-indirimi-mobil.search-tr.online
 101-extra-bugune-ozel-alisveris-sepet-indirim-cepte-tr.trendvs.online
 101-extra-bugune-ozel-alisveris-shop-indirimleri-tr.bilgi-cepte-shop.online
 101-extra-bugune-ozel-alisveris-tr.bilcep.online
@@ -2208,6 +2210,7 @@
 101-extra-online-alisveris-sadece-bugun-indirim.cepselci.site
 101-extra-online-bugune-ozel-mobil-indirim-sepeti-tr.trend-burada-tr.online
 101-extra-online-bugune-ozel-sepette-indirim-asliveris-cep-tr.sepetteal.online
+101-extra-online-mobil-alisveris-indirimi-tr.boy040563.site
 101-extra-online-mobil-sadece-bugune-ozel-firsatlar.online-trend.online
 101-extra-online-ozel-alisveris-indirim-tr.alisveris.top
 101-extra-online-ozel-firsatlar-mobil-sepet-tr.bilgi-ver.online
@@ -2265,6 +2268,7 @@
 101-extra-sadece-bugune-ozel-mobil-alisveris-indirimleri-tr.sepetra-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris-sepet-tr.max-shop-tr.online
 101-extra-sadece-bugune-ozel-mobil-alisveris.siparisvar.top
+101-extra-sadece-bugune-ozel-mobil-cep-tr.siparis.top
 101-extra-sadece-bugune-ozel-mobil-firsat-indirimleri-tr.trendceps.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-shop-tr.avantajshop.online
 101-extra-sadece-bugune-ozel-mobil-indirim-sepeti-tr.eticaret-mobil.online
@@ -2286,6 +2290,7 @@
 101-extra-sadece-bugune-ozel-online-alisveris-sepet-indirimleri.mobilsde.online
 101-extra-sadece-bugune-ozel-online-alisveris-sepeti-tr.bur90807.site
 101-extra-sadece-bugune-ozel-online-alisveris-shop-tr.expres-tr.online
+101-extra-sadece-bugune-ozel-online-cepte-tr.trendboxtr.online
 101-extra-sadece-bugune-ozel-online-indirim-alisveris-sepette.expert-shop.online
 101-extra-sadece-bugune-ozel-online-indirim-sepeti-tr.shopstr.online
 101-extra-sadece-bugune-ozel-online-mobil-shop-indirimleri-tr.alisveriscepte.online
@@ -2426,6 +2431,9 @@
 101-mayisozelfirsat.online
 101-mayisson.com
 101-mayissongun.com
+101-mobil-alisveris-online-tr.kasim-ozel.online
+101-mobil-alisveris-sadece-bugune-ozel-tr.meraz441.me
+101-mobil-alisvers-online-ozel-tr.sponsorda.online
 101-mobil-bugune-ozel-alisveris-sepeti-indirim-mobilde-tr.sepetimde.online
 101-mobil-bugune-ozel-extra-indiriml.shopping-tr.online
 101-mobil-bugune-ozel-indirim-sadece-online-alisveris-tr.extramarket.online
@@ -16412,6 +16420,7 @@
 5165651651651165.duckdns.org
 5166kaptikacti.xyz
 516843542.online
+516867200712.cloud
 5169426237609.cloud
 51694725.cloud
 51718141815trk.com.tr
@@ -39976,7 +39985,6 @@ akbankcep.com.de
 akbankcepsube2021cepgirisimobil.com
 akbankcepsube2021cepgirisimobilsube.com
 akbankcepsube2021cepgirisimobilsubesi.com
-akbankcoin.com
 akbankcomtr.com
 akbankdeneme.co.vu
 akbankdestek.cf
@@ -40710,6 +40718,7 @@ akdyrfrsat.shop
 ake2154639.com
 akebenkesinakiit.top
 akedemi3d.xyz
+akeepleiadfavus.top
 akefsmblsbbe.duckdns.org
 akeirde.com
 akekdfksadkfleler.xyz
@@ -54018,6 +54027,7 @@ arzumsseninlew.com
 arzumsstwtw.com
 arzumstindirimne.com
 arzumstindirimsizinns.com
+arzumstindirimszzl.com
 arzumstindirimwq.com
 arzumstwtwc.com
 arzumtblenn.com
@@ -58463,7 +58473,9 @@ avsonlinefilom.me
 avsoto.com
 avsotofly.com
 avsotokirala.net
+avsotokirala.online
 avsotokiralama.net
+avsotokiralama.online
 avsotokoc.net
 avsotokockiralama.com
 avsotomobilkirala.com
@@ -58479,6 +58491,7 @@ avsrentacar.online
 avsrentacar.org
 avsrentacarfilo.com
 avsrentacarfilo.net
+avsrentacars.online
 avsrental.com
 avsrental.net
 avsrentalcar.net
@@ -59860,6 +59873,7 @@ b-va-tr.my-homeip.com
 b-wallet.hopto.org
 b-wcl2022.com
 b-yy.xyz
+b.101-kasimgece29w.org
 b.1s2.in.ua
 b.688.org
 b.7thegamejuststarted11k7.com
@@ -62589,7 +62603,6 @@ bankacilikdenetleme.tk
 bankacilikdenetlemekurumu.com
 bankacilikislemler.com
 bankaciyiz.net
-bankaciyiz.site
 bankaconfirmform.ml
 bankadenetlemekurulu.tk
 bankadenetlemekurumu.ml
@@ -62623,7 +62636,6 @@ bankalar-aidathizmetleribilgigirisihizmetim.com
 bankalar-birligiedevletgovtr.tk
 bankalararasikartmerkeziiade.com
 bankalarbirligi-kartgirisi.com
-bankalarlabirlikte.xyz
 bankalarsitesi.com
 bankamcepte.com
 bankamiadedevlet-gov-tr.com
@@ -79502,7 +79514,6 @@ bireysel.namebakur.site
 bireysel.online
 bireysel.teb.com.tr.xn--gris-sanalsub-wib65d.net
 bireysel.tech
-bireysel.world
 bireysel.xn--zraatbankasi-5fb.com
 bireysel.xn--zraatbasvuru-5fb.online
 bireysel.xut1.com
@@ -79862,7 +79873,6 @@ bireyseliscep.com
 bireyseliscepsube.com
 bireyselislem-isbank.com
 bireyselislem.net
-bireyselislemim.com
 bireyselislemler-bbva.cfd
 bireyselislemler-bbva.com
 bireyselislemler-bonuspuan.space
@@ -88875,6 +88885,7 @@ borcodemeleri.online
 borcodememerkzi.net
 borcodemesi-edevlet.com
 borcodme.22web.org
+borcodmeislemleriniz.duckdns.org
 borcom.de
 borcortakplakaodemesi.info
 borcsckmmgll.net
@@ -143346,6 +143357,7 @@ e-sube-yapikredi-giris.com
 e-sube-yapikredi-tr.com
 e-sube-ziraat.online
 e-sube.adil-yatirim.org
+e-sube.cepteteb-online.com
 e-sube.coin-tr.net
 e-sube.hdfportfoy.com
 e-sube.hedefborsa.com
@@ -151232,7 +151244,6 @@ einternet-teb-basvur.com
 einternetakbank.com
 einternetsubeakbank.online
 einternetsubem.com
-einternetsubesi-yapikredi.website
 einternetsubesi.com
 eiou7tar.ddns.net
 eipdpgurooniskwwk.net
@@ -161499,7 +161510,6 @@ everettholland76.xyz
 everfound.anondns.net
 evergi-tasit.com
 evergift.gifts
-evergiler.com
 evergrovia.com
 evergsanace.net
 everide.shop
@@ -167265,6 +167275,7 @@ fentris.org
 fentrov.best
 fenulora.com
 fenulqora.com
+fenvatru.cfd
 fenvefizikdusunceler.xyz
 fenzor.com
 feodosh.hopto.org
@@ -167577,6 +167588,7 @@ ffnhbu.buzz
 ffnm-cancel.duckdns.org
 ffoc9szd.duckdns.org
 ffofficialbaru65.duckdns.org
+ffokncoats2c.gleeze.com
 ffooommevwdmekuqm.com
 fform-dolldur--iade.com
 fform-dolldur-iade.com
@@ -178712,7 +178724,6 @@ garanti.yyepyni.com
 garanti10gb-tr.com
 garanti10gbinternetal.com
 garanti10gbinternetkazanmasansi.com
-garanti1one.com
 garanti2018hediyesi.com
 garanti2019.com
 garanti2019da.tk
@@ -178840,7 +178851,6 @@ garantibankaidatiade-tr.vg
 garantibankaidatiade.com
 garantibankam-qz8e.vercel.app
 garantibankam.com
-garantibankam.net
 garantibankam.tk
 garantibankam.xyz
 garantibankambbva.tk
@@ -180140,7 +180150,6 @@ garantiihtiyackredisi.com
 garantiiibbva.com
 garantiiibnkmobill.mooo.com
 garantiiionayyyformuuu.213-142-153-140.plesk.page
-garantiiione.com
 garantiiiprmsynnbsvr.click
 garantiiis.net
 garantiikreedi-23yh.vercel.app
@@ -180430,7 +180439,6 @@ garantimobil.faizsizfirsat.club
 garantimobil.live
 garantimobil.ml
 garantimobil.org
-garantimobil.website
 garantimobil2025.duckdns.org
 garantimobil72727373.shop
 garantimobilapps.xyz
@@ -195303,6 +195311,7 @@ guvenli-tamamla.com
 guvenli-tedarik.com.tr
 guvenli-tedarik.online
 guvenli-telefoncum.za.com
+guvenli-teslim.com
 guvenli-teslimat.com
 guvenli-ticaret.com.tr
 guvenli-ticaretim.com
@@ -207878,6 +207887,7 @@ hemenaracbakim.blogspot.com
 hemenaracinikirala.com.tr
 hemenaracinikirala.xyz
 hemenarackirala-yolcu360.com
+hemenarackirala.net
 hemenarackirala.online
 hemenarackirala360dan.online
 hemenarackiralama.com
@@ -208075,6 +208085,8 @@ hemenev2025.com
 hemenevimbasvuru.com
 hemenevlen.blogspot.com
 hemenevlilikdestek.pw
+hemenfilokirala.net
+hemenfilokiralama.net
 hemenfirsatadahilolkacirma.com
 hemenfirsatadahilolunkacirmayin.info
 hemenfirsatci.net
@@ -208467,7 +208479,10 @@ hemenonlinekredi.online
 hemenonlinesosyalkont.com
 hemenonlniislem.net
 hemenotoarackiralama.com
+hemenotokirala.net
+hemenotokiralama.net
 hemenotokiralama.online
+hemenotomobilkiralama.com
 hemenozelbasvurubinnce.tech
 hemenpaket.xyz
 hemenpaketyukle.com
@@ -215363,11 +215378,15 @@ hizlianindaalisveris.com.tr
 hizlianindaalisveris.online
 hizlianindaalisveris.xyz
 hizlianlikserilkampanyalarimburada.xyz
+hizliarabakirala.net
 hizliarabakirala.site
 hizliarabakirala.tk
+hizliarabakiralama.com
+hizliarabakiralama.net
 hizliarabakiralama.site
 hizliarabalarkirala.com.tr
 hizliarabalarkirala.xyz
+hizliarabanikirala.online
 hizliaracadreseteslimat.online
 hizliaracbayiksies.blogspot.com
 hizliaracbayiksiess.blogspot.com
@@ -215760,6 +215779,7 @@ hizlievim-yuzyil.online
 hizlifaturaode.com
 hizlifaturaode.com.tr
 hizlifilokirala.net
+hizlifilokiralama.net
 hizlifilolar.com
 hizlifilom.com
 hizlifinansyeriniz.xyz
@@ -221386,7 +221406,6 @@ httpgooglecom.com
 httphobalacubbals.site
 httpppitshoppa5.xyz
 httpqwwqqwqwqwqwptyftyrbkalas.xyz
-httprizdls.com
 httprxndevu-hizmetleri.net
 httprxndevu-hizmetlerim.net
 httprxndevu-hizmetlerin.net
@@ -223344,7 +223363,6 @@ i-translate.xyz
 i-trustcapital--login-sso.webflow.io
 i-vip.zapto.org
 i-yapikredisubem.com
-i-yapkredi.com
 i-yilsonunaozel-isbakforum-online.cf
 i-yilsonunaozel-isbakforum-online.ga
 i-yilsonunaozel-isbakforum-online.gq
@@ -232733,6 +232751,7 @@ infosystemsllc.com
 infotelegram.org
 infotelmessagerie.duckdns.org
 infoterkiinii.xyz
+infotrsk.casa
 infoupdate-it.top
 infoupdatefebruary.com
 infoupdatexflnity.ddns.net
@@ -233902,7 +233921,6 @@ intangiblequery.top
 intangiblerash.top
 intar-net.site
 intar-net.store
-intarnersube-garanti.com
 intarnetim.online
 intarnetim.store
 intasn.xyz
@@ -235040,7 +235058,6 @@ internetsubesi-ingbank-tr.ph
 internetsubesi-ingbank-tr.ws
 internetsubesi-ingbank.com
 internetsubesi-ingbank.ml
-internetsubesi-isbank.com
 internetsubesi-isbank.online
 internetsubesi-isbanka.com
 internetsubesi-kampanya.com
@@ -235093,7 +235110,6 @@ internetsubesi-webpagess.best
 internetsubesi-wepapplication.site
 internetsubesi-yapiikredi.com
 internetsubesi-yapikredi.online
-internetsubesi-yapikredi.xyz
 internetsubesi-yapikredii.com
 internetsubesi-ziraat.com
 internetsubesi-ziraatmaximum.com
@@ -235325,8 +235341,6 @@ interseqf.com
 intershare.zapto.net
 interskr.com
 interstellise.space
-intersube-garanti.com
-intersube-yapikredi.com
 intervenedeprive.top
 interventionglamourous.top
 interventionherald.top
@@ -242235,7 +242249,6 @@ isube-garanti-cekilisi.com
 isube-garanti-mobil.com
 isube-garanti-mobilsube.com
 isube-garanti.click
-isube-garanti.org
 isube-garantiban-login.cf
 isube-garantibank-login.tk
 isube-garantibankasi-login.cf
@@ -264940,6 +264953,7 @@ kodklq.info
 kodkodgelbitmedensendeal.online
 kodlar.name.tr
 kodmxodeh.net
+kodoacnaktnase.mywire.org
 kodor435asdasdasdsins.site
 kodorasdasdas325421dsins.site
 kodorasdasdasdsins.site
@@ -264999,7 +265013,6 @@ koinim-tr.net
 koinim.com.coinone-com.com
 koinim.me
 koinim.pw
-koinim.tk
 koinim.today
 koinim1.com
 koinimm.com
@@ -265118,9 +265131,13 @@ kolayalisverisveriget.com
 kolayalisverisyap.online
 kolayaliverisler.uk
 kolayapphg.is-best.net
+kolayarabakirala.net
+kolayarabakiralama.net
 kolayarac.com.tr
 kolayarac.net
 kolayarackirala.cloud
+kolayarackirala.net
+kolayarackiralama.net
 kolaybasvur.online
 kolaybasvuru-evdekalsagliginizicincovid.com
 kolaybasvuru.online
@@ -265240,6 +265257,7 @@ kolayodemelerfatura.net
 kolayodemeodemekolayssssjsyyysusysss.xyz
 kolayodemeonline.com
 kolayotokirala.com
+kolayotokiralama.net
 kolayotokiralama.online
 kolaypaneltr.com
 kolayparakazanci.xyz
@@ -267976,6 +267994,7 @@ kriptobagis.com
 kriptoberksite.site
 kriptodunyasi.online
 kriptoefsanesi.net
+kriptoetkinlik.online
 kriptoex.com
 kriptofirsatlarinikacirma.store
 kriptofirsatlarinikacirma.xyz
@@ -275559,7 +275578,6 @@ logikcraft.pro
 logikfermound.pro
 logili.duckdns.org
 logimetumasuiiiff.webflow.io
-login--yapiikredii.com
 login--yapikredi.com
 login-0050.duckdns.org
 login-434.serveblog.net
@@ -315044,6 +315062,8 @@ online-alisveris-sepetim.com
 online-alisveris-sepetimiz.com
 online-alisveris-sistemi.com
 online-alisveris-tr-mobil.duckdns.org
+online-alisveris-tr.alisverisburada.top
+online-alisveris-tr.cebindevar.top
 online-alisveris-tr.online
 online-alisveris-tr.sa.com
 online-alisveris-yapin.com.tr
@@ -315921,7 +315941,6 @@ online-puankampanyasi-katilim.ml
 online-puankampanyasi-katilim.tk
 online-qnbfinans-basvurulari.com
 online-qnbfinans.com
-online-qnbfinansbank.com
 online-qnbfinansbankbasvurulari.ga
 online-qnbfinansbankbasvurulari.ml
 online-qnbfinansbankbasvurulari.tk
@@ -316607,7 +316626,6 @@ onlinebankaciliikkurum.com
 onlinebankacilik-garantibankasi-giris.ws
 onlinebankacilik-giris.com
 onlinebankacilk.com
-onlinebankaclik.com
 onlinebankaislemler.com
 onlinebankasistemiiadelerim.com
 onlinebankgiris.gq
@@ -321000,7 +321018,6 @@ osymbasvuru.netlify.app
 osymbasvurugov.net
 osymbasvurular.org
 osymbelgesorgulama.online
-osymbilgilendirmesi.com
 osymcinizgeldiburadayizdevlet12612.com
 osymerwqsd.blogspot.com
 osymexse.blogspot.com
@@ -340548,6 +340565,7 @@ ptt-avm-onlinex.cfd
 ptt-avm-portal.online
 ptt-avm-sale-online.online
 ptt-avm-sepeetim.online
+ptt-avm-sepet-alisveris.com
 ptt-avm-sepet-onayli.com.tr
 ptt-avm-sepet-siparis.online
 ptt-avm-sepetim-aktif.com.tr
@@ -342023,6 +342041,7 @@ pttavm.islemlerle-tamamla.com
 pttavm.islemlerle-tr.com
 pttavm.kampanya.info.tr
 pttavm.kampanya2024.com
+pttavm.kargomhizlikapimda.com
 pttavm.kolay-tamamla.com
 pttavm.kolayodeyin.com.tr
 pttavm.kolaysepet.online
@@ -366877,8 +366896,6 @@ sanalsube-yapikredi.tk
 sanalsube-yapikredii.com
 sanalsube-ziraat.website
 sanalsube.info
-sanalsube.net
-sanalsube.org
 sanalsubem-akbank.com
 sanalsubem-yapikredi.com
 sanalsubem-yapikredii.com
@@ -379302,6 +379319,8 @@ simdialdinadlin.shop
 simdialdinaldinpazartesitesteresini.xyz
 simdialdiniz1001.online
 simdialdinnet.shop
+simdiarabakiralama.com
+simdiarackiralama.com
 simdiaraclarguvenli.org.tr
 simdiaviskirala.online
 simdiaviskiralama.online
@@ -393379,7 +393398,6 @@ sube-pari.com
 sube-parimdestek.com
 sube-pass.sa.com
 sube-password.website
-sube-qnbfinans.com
 sube-qnbfinansbank--enpara.com
 sube-qnbfinansbank-enpara.com
 sube-ramazanfirsat.cfd
@@ -393707,6 +393725,7 @@ subem-tr-cepteteb.com
 subem-ziraatbankasi.com
 subem.benburdaanindabasvuru.site
 subem.bndnzimfirsatlar.xyz
+subem.cepteteb-online.com
 subem.sa.com
 subemakbank.com
 subemakbankk.com
@@ -399738,9 +399757,11 @@ tarmkooperatfide.blogdns.com
 tarmkoopermarke.blogdns.com
 tarmkoopmarket-onl.blogdns.com
 tarmkoopmarksonlinea.cechire.com
+tarmkoopmarksonlineqq.dyndns.tv
 tarmkoparmatifmarket.blogdns.com
 tarmkoperatif.blogdns.com
 tarmkopermarket.blogdns.com
+tarmkpmarkonlin.blogdns.com
 tarmlkbayi.net
 tarmlkbayim.net
 tarmrrpzr.net
@@ -413479,6 +413500,7 @@ tr.betparibugirisi.top
 tr.binncekampanya.shop
 tr.blaze-mobiles.com
 tr.bonyhyperc.cfd
+tr.cepteteb-online.com
 tr.corei1amdx.cfd
 tr.dradshostin.shop
 tr.e-i-hizmetleri.de
@@ -414061,7 +414083,6 @@ trafikbayisee.com
 trafikbayitahsilat.ml
 trafikbildiri.site
 trafikbilgiii.weebly.com
-trafikbilgilendirme.wordpress.com
 trafikbilgilendirmeleri.wordpress.com
 trafikbilgilendirmesi.weebly.com
 trafikbilgisi.online
@@ -414178,7 +414199,6 @@ trafikcezasi-odeme-2019.com
 trafikcezasi-odeme.ml
 trafikcezasi-uygulamasi.online
 trafikcezasi.ml
-trafikcezasi.online
 trafikcezasi.sg-host.com
 trafikcezasi023.net
 trafikcezasi2.blogspot.com
@@ -442766,7 +442786,6 @@ web-bella.com
 web-bilgilerimiadeler-edevlet.com
 web-binance.net
 web-binancetr.com
-web-bireyselyapikredi.com
 web-bncadestek.com
 web-bntr.com
 web-bntr.online
@@ -448163,7 +448182,6 @@ workin13141.ddns.net
 working-ekranlar-my-in.za.com
 working-out.myonlineportal.ch
 workingcouples.com
-workingin.ae
 workingmoodhus.hopto.org
 workingoni.xyz
 worklratilsingencclr.top
@@ -448250,7 +448268,6 @@ world76yilozel.com
 worldakete.duckdns.org
 worldatdoor.in
 worldawaitsgo.com
-worldbankloan.com
 worldbasvuryapikredi.com
 worldbimcell.ml
 worldbinanceactivasyon.strangled.net
@@ -458170,9 +458187,6 @@ xn--apirdi-ybb7451djpa.com
 xn--apired-ybb7761ddla.com
 xn--apiredi-6gb8169d.com
 xn--apkday-u9a.app
-xn--apkrd-3sa2zshy35w.com
-xn--apkrd-xsa9zshy35w.com
-xn--apkrdi-63a5ty35w.com
 xn--apred-3sa68brb8600c.com
 xn--apred-o4ad8bz383c.com
 xn--apred-xsa39brb8600c.com
@@ -459329,7 +459343,6 @@ xn--garantibankas89140720-wgd.yonlendirfacebook.lat
 xn--garantibbv-14a.com
 xn--garantibbvabankas-svc.net
 xn--garantibbvabankas-svc.ph
-xn--garantibreyselsube-l0c.com
 xn--garantifrsatlar-flch.com
 xn--garantikred-9zb.com.tr
 xn--garantiyatrm-b5bb.com.tr
@@ -460694,10 +460707,8 @@ xn--qnbfinnsbnk-wt9ed.com
 xn--qnbfinnsbrk-d7ad.ph
 xn--qnbfnanbank-gdb99l.com
 xn--qnbfnansbank-ifb048e.ws
-xn--qnbfnansbnk-g7a4m.com
 xn--qnbfnansbnk-npara-xpb9mwc.com
 xn--qnbfnasbank-subesi-h0c.com
-xn--qnbfnnsbank-p8a6h.com
 xn--qnbfnnsbnk-b5a3lym.com
 xn--qnbherzamankazandrr-w5cb.com
 xn--qnbifinansbnk-seb.com
@@ -461497,7 +461508,6 @@ xn--yapiikred-e5a.com
 xn--yapikedi-7ub.com
 xn--yapikedi-8e0d.com
 xn--yapikrdi-9db.com
-xn--yapikrdi-9db.net
 xn--yapikrdi-g1a.com
 xn--yapikrdimbil-teb7l.com
 xn--yapikred-0kb.com
@@ -461645,7 +461655,6 @@ xn--ypikrd-pta2e2a.com
 xn--ypikrdi-exa86b.com
 xn--ypikrdi-hwa86b.com
 xn--ypikrdi-pwa95b.com
-xn--ypikrdi-x8a7619d.com
 xn--ypikrdii-iza8f.com
 xn--ypikredi-2dd.com
 xn--ypikredi-q00d.com
@@ -461662,7 +461671,6 @@ xn--ypkrdi-ita9e78a.com
 xn--ypkrdi-q9a0041dkga.com
 xn--ypkrdi-w0a7nni.com
 xn--ypkred-1va16co33s.com
-xn--ypkred-3za99ae.com
 xn--ypkred-8va35cz10t.com
 xn--ypkred-o4ad6931dkga.com
 xn--ypkred-q9ae1398d.com
@@ -464207,7 +464215,6 @@ yapiceptebasvurular.vercel.app
 yapiceptemobil.com
 yapiceptemobiliniz.com
 yapicepteonaylandi.vercel.app
-yapicoin.com
 yapicreditsavings.com
 yapida---martsurprizleri.cf
 yapida---martsurprizleri.ml
@@ -465145,7 +465152,6 @@ yapikredikatilimavantaj.com
 yapikredikatilimm.com
 yapikredikayit.com
 yapikredikayitcekilisi.tk
-yapikredikazanc.com
 yapikredikazandirir.com
 yapikredikazandirir.rf.gd
 yapikredikazandiriyo.com
@@ -465301,7 +465307,6 @@ yapikrediozelsubesi.com
 yapikredip.com
 yapikrediplc.com
 yapikredipromosyon.com
-yapikredipuan.com
 yapikrediqrcode.com
 yapikrediqrkampanyasi.com
 yapikredis.com
@@ -465324,7 +465329,6 @@ yapikredisozlesme.com
 yapikredisubatfirsatlari.cf
 yapikredisubatfirsatlarim.cf
 yapikredisube-tr.com
-yapikredisube.world
 yapikredisubebireysel.com
 yapikredisubee.com
 yapikredisubegiris.net
@@ -465389,9 +465393,7 @@ yapikrediworld71.com
 yapikrediworldbasvur.com
 yapikrediworldbasvuru.com
 yapikrediworldbireysel.com
-yapikrediworldcardcepmobilsubesi.com
 yapikrediworldcardislem.ph
-yapikrediworldcardmobilcep.com
 yapikrediworldcekilis.com
 yapikrediworlddunyasi.com
 yapikrediworldguvenlik.com
@@ -465452,7 +465454,6 @@ yapikreidi.com
 yapikreidibankasi.com
 yapikrejmbyram.com
 yapikreldi.com
-yapikreldimbreyselisubem.xyz
 yapikrendi.com
 yapikride-tr.com
 yapikrkedionlinebank.com
@@ -465588,7 +465589,6 @@ yapipromosyonhafta.site
 yapirebi.com
 yapirediiade-tr.com
 yapirkedi.com
-yapirkredi.com
 yapirlkredi.com
 yapisalbildirim.com
 yapisalkonutlar.baby
@@ -467954,7 +467954,6 @@ yenicift.nicepage.io
 yenicigecisim.sg-host.com
 yenicksacbisweasd.net
 yeniconacoa1.nicepage.io
-yenicozumlerimiz.com
 yenicrfsonlingnc.cfd
 yenidairem.blogspot.com
 yenidalga.online
@@ -469399,6 +469398,7 @@ yereltarimmagazasi.online
 yerenekeneme.net
 yerenemederkeler.online
 yererymanw.duckdns.org
+yerfilo.com
 yerfins.com
 yerhgs.sg-host.com
 yerhgsz.com
